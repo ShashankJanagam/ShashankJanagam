@@ -30,8 +30,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shashank-Janagam&show_icons=true&theme=tokyonight&title_color=FFD700&icon_color=FFD700&text_color=ffffff&bg_color=0,000000,2d1a50" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Shashank-Janagam&theme=tokyonight&hide_border=true&ring=FFD700&fire=FFD700&currStreakLabel=FFD700&background=0,000000,2d1a50" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shashijanagam&show_icons=true&theme=tokyonight&title_color=FFD700&icon_color=FFD700&text_color=ffffff&bg_color=0,000000,2d1a50" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=shashijanagam&theme=tokyonight&hide_border=true&ring=FFD700&fire=FFD700&currStreakLabel=FFD700&background=0,000000,2d1a50" width="48%" />
 </p>
 
 ---
@@ -47,7 +47,7 @@
 ## 🌐 Connect with Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shashank-janagam-532b66291/" target="_blank">
+  <a href="https://www.linkedin.com/in/shashankjanagam-532b66291/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-4B3F72?style=for-the-badge&logo=linkedin&logoColor=FFD700" />
   </a>
   <a href="mailto:shashankjanagam04@gmail.com">
@@ -61,5 +61,5 @@
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shashank-Janagam&color=FFD700&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=shashijanagam&color=FFD700&style=flat-square" />
 </p>
